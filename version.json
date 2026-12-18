@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.12",
-    "version": "1.3.12",
-    "size": 61592103,
-    "title": "登录改成账号登录，下载改 4 段并发",
-    "desc": "手机版不再显示二维码，点按钮直接在应用内登录哔哩哔哩；下载拆成 4 段并发，并在多个 upos 镜像间挑最快的域名。",
+    "tag": "android-v1.3.13",
+    "version": "1.3.13",
+    "size": 61593059,
+    "title": "打开位置直接进相册",
+    "desc": "「打开文件位置」不再按电脑版逻辑找文件夹，改成打开系统相册，保存位置说明同步改成进相册。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.12/FrameKeep-1.3.12-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.13/FrameKeep-1.3.13-android.apk"
   }
 }
