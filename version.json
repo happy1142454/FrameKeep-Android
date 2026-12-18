@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.13",
-    "version": "1.3.13",
-    "size": 61593059,
-    "title": "打开位置直接进相册",
-    "desc": "「打开文件位置」不再按电脑版逻辑找文件夹，改成打开系统相册，保存位置说明同步改成进相册。",
+    "tag": "android-v1.3.14",
+    "version": "1.3.14",
+    "size": 61593807,
+    "title": "引擎下载改 8 路分片并发",
+    "desc": "B 站走的引擎下载补上分片并发与分块拉取，速度掉到 100KB/s 自动换连接；更新包改走官网边缘代理。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.13/FrameKeep-1.3.13-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.14/FrameKeep-1.3.14-android.apk"
   }
 }
