@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.20",
-    "version": "1.3.20",
-    "size": 61600487,
-    "title": "大图不再被舞台裁掉",
-    "desc": "舞台取消裁剪，尺寸异常时大图直接钉在屏幕中央；底栏显示实测尺寸便于定位。",
+    "tag": "android-v1.3.21",
+    "version": "1.3.21",
+    "size": 61600463,
+    "title": "长标题撑歪坐标系导致大图出屏",
+    "desc": "灯箱列宽锁定，大图改为固定居中，不再被超长标题撑出屏幕。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.20/FrameKeep-1.3.20-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.21/FrameKeep-1.3.21-android.apk"
   }
 }
