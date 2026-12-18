@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.16",
-    "version": "1.3.16",
-    "size": 61598159,
-    "title": "图集图片分流加载",
-    "desc": "快手图床直连、抖音B站走代理，失败自动换另一条路。",
+    "tag": "android-v1.3.17",
+    "version": "1.3.17",
+    "size": 61598327,
+    "title": "大图不再纯黑",
+    "desc": "灯箱图片改成铺满舞台等比缩放，修掉高度算成 0 导致的纯黑。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.16/FrameKeep-1.3.16-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.17/FrameKeep-1.3.17-android.apk"
   }
 }
