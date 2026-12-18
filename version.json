@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.17",
-    "version": "1.3.17",
-    "size": 61598327,
-    "title": "大图不再纯黑",
-    "desc": "灯箱图片改成铺满舞台等比缩放，修掉高度算成 0 导致的纯黑。",
+    "tag": "android-v1.3.18",
+    "version": "1.3.18",
+    "size": 61599223,
+    "title": "大图尺寸改由 JS 硬算",
+    "desc": "大图宽高按容器真实像素算好后写死，不再交给 CSS 推导，修掉纯黑。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.17/FrameKeep-1.3.17-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.18/FrameKeep-1.3.18-android.apk"
   }
 }
