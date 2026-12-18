@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.10",
-    "version": "1.3.10",
-    "size": 61580063,
-    "title": "记录不再丢，检查更新不再瞎说",
-    "desc": "下载完成立刻落盘，重开不会再被当成下载中断、记录也不会消失；检查更新改成先问 GitHub 实时接口，不再被 jsDelivr 的十几小时缓存误导。",
+    "tag": "android-v1.3.11",
+    "version": "1.3.11",
+    "size": 61581587,
+    "title": "切主题时状态栏和页面一起变",
+    "desc": "状态栏颜色改成 180ms 渐变，页面底色也加了同样时长的过渡，先让页面画完再起状态栏动画，不再时间栏先跳一下。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.10/FrameKeep-1.3.10-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.11/FrameKeep-1.3.11-android.apk"
   }
 }
