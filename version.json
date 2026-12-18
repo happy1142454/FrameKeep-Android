@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.15",
-    "version": "1.3.15",
-    "size": 61747069,
-    "title": "图集大图不再黑屏，右滑返回能用",
-    "desc": "图片改走本地 HTTP 服务，取不到会明确提示；返回键与右侧滑返回先关大图/弹窗，再退 App。",
+    "tag": "android-v1.3.16",
+    "version": "1.3.16",
+    "size": 61598159,
+    "title": "图集图片分流加载",
+    "desc": "快手图床直连、抖音B站走代理，失败自动换另一条路。",
     "date": "2026.12.18",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.15/FrameKeep-1.3.15-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.16/FrameKeep-1.3.16-android.apk"
   }
 }
