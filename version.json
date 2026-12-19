@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.27",
-    "version": "1.3.27",
-    "size": 61604091,
-    "title": "顶栏重做 · 未读红点 · 图集操作条吸底",
-    "desc": "手机顶栏改成看得懂的按钮，新下载记录亮红点并计入角标，图集全选与下载按钮常驻底部，同时修复下载完成后记录可能丢失的问题。",
+    "tag": "android-v1.3.28",
+    "version": "1.3.28",
+    "size": 61604179,
+    "title": "全选与下载按钮等高",
+    "desc": "图集页底部的「取消全选」和「下载所选图片」现在锁成同一个高度、同一条基线，不再一个高一个矮；下载按钮自带的上边距也清掉了。",
     "date": "2026.12.19",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.27/FrameKeep-1.3.27-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.28/FrameKeep-1.3.28-android.apk"
   }
 }
