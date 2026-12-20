@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.3.28",
-    "version": "1.3.28",
-    "size": 61604179,
-    "title": "全选与下载按钮等高",
-    "desc": "图集页底部的「取消全选」和「下载所选图片」现在锁成同一个高度、同一条基线，不再一个高一个矮；下载按钮自带的上边距也清掉了。",
-    "date": "2026.12.19",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.28/FrameKeep-1.3.28-android.apk"
+    "tag": "android-v1.3.34",
+    "version": "1.3.34",
+    "size": 62097367,
+    "title": "去掉点击时的蓝框",
+    "desc": "点任何按钮都不再盖一层浅蓝方块，按钮反馈改由自身按压态完成；团队页随安装包内置，返回键或左上角箭头都能退回。",
+    "date": "2026.12.20",
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.3.34/FrameKeep-1.3.34-android.apk"
   }
 }
