@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.4.1",
-    "version": "1.4.1",
-    "size": 65833839,
-    "title": "拾帧 1.4.1",
-    "desc": "新增 AI 增强加速下载；液态玻璃导航深浅色自适应与菜单卡顿修复；动图保存为 GIF、实况作品抓取；快手解析加固；新增可随时查看的《用户协议与免责声明》。",
-    "date": "2026.12.25",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.1/FrameKeep-1.4.1-android.apk"
+    "tag": "android-v1.4.2",
+    "version": "1.4.2",
+    "size": 65779632,
+    "title": "拾帧 1.4.2",
+    "desc": "修复右上角三点菜单液态玻璃弹出时闪现抖动（弹一下抽一下）的问题，菜单弹出与背景磨砂过渡更顺滑；完整保留 1.4.1 全部功能与修复。",
+    "date": "2026.12.26",
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.2/FrameKeep-1.4.2-android.apk"
   }
 }
