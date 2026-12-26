@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.4.2",
-    "version": "1.4.2",
-    "size": 65779632,
-    "title": "拾帧 1.4.2",
-    "desc": "修复右上角三点菜单液态玻璃弹出时闪现抖动（弹一下抽一下）的问题，菜单弹出与背景磨砂过渡更顺滑；完整保留 1.4.1 全部功能与修复。",
+    "tag": "android-v1.4.3",
+    "version": "1.4.3",
+    "size": 62216039,
+    "title": "拾帧 1.4.3",
+    "desc": "修复若干已知小问题与偶发异常，提升应用整体运行稳定性；优化页面切换与列表滑动响应速度，提升应用整体流畅度；改进下载任务状态反馈与异常恢复，修复部分机型深色、浅色模式切换的显示细节，优化返回键与弹窗交互响应。",
     "date": "2026.12.26",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.2/FrameKeep-1.4.2-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.3/FrameKeep-1.4.3-android.apk"
   }
 }
