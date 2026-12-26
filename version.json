@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.4.3",
-    "version": "1.4.3",
-    "size": 62216039,
-    "title": "拾帧 1.4.3",
-    "desc": "修复若干已知小问题与偶发异常，提升应用整体运行稳定性；优化页面切换与列表滑动响应速度，提升应用整体流畅度；改进下载任务状态反馈与异常恢复，修复部分机型深色、浅色模式切换的显示细节，优化返回键与弹窗交互响应。",
+    "tag": "android-v1.4.4",
+    "version": "1.4.4",
+    "size": 60945668,
+    "title": "拾帧 1.4.4",
+    "desc": "修复若干已知小问题与偶发异常，提升应用整体运行稳定性；优化菜单弹出与收起动画细节，改进页面切换与列表滑动响应速度，提升应用整体流畅度；优化深色、浅色模式切换时界面与顶部状态栏的显示一致性，修复部分场景下显示细节问题，完善交互体验。",
     "date": "2026.12.26",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.3/FrameKeep-1.4.3-android.apk"
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.4/FrameKeep-1.4.4-android.apk"
   }
 }
