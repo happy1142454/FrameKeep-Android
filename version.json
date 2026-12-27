@@ -1,11 +1,11 @@
 {
   "latest": {
-    "tag": "android-v1.4.4",
-    "version": "1.4.4",
-    "size": 60945668,
-    "title": "拾帧 1.4.4",
-    "desc": "修复若干已知小问题与偶发异常，提升应用整体运行稳定性；优化菜单弹出与收起动画细节，改进页面切换与列表滑动响应速度，提升应用整体流畅度；优化深色、浅色模式切换时界面与顶部状态栏的显示一致性，修复部分场景下显示细节问题，完善交互体验。",
-    "date": "2026.12.26",
-    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.4/FrameKeep-1.4.4-android.apk"
+    "tag": "android-v1.4.5",
+    "version": "1.4.5",
+    "size": 60962191,
+    "title": "拾帧 1.4.5",
+    "desc": "新增「小说高级下载器」入口：支持小说、漫画、短剧等更多种类书籍下载，一键官方源加速下载与自动安装，卡片内置「?」使用步骤说明；原小说解析下载功能完整保留；优化页面加载缓存，更新后新版本即时生效。",
+    "date": "2026.12.27",
+    "url": "https://github.com/happy1142454/FrameKeep-Android/releases/download/android-v1.4.5/FrameKeep-1.4.5-android.apk"
   }
 }
